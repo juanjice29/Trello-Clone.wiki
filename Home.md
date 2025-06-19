@@ -1,4 +1,4 @@
-¡Bienvenido a la Wiki del proyecto Trello-API!
+¡Bienvenido a la Wiki del proyecto Trello-Clone!
 
 Esta aplicación es una alternativa a Trello, diseñada para facilitar la colaboración en proyectos. Su objetivo es permitir que los equipos trabajen juntos de manera eficiente, organizando tareas en un entorno que fomente la comunicación y la productividad. Con una interfaz intuitiva, los usuarios pueden gestionar proyectos optimizando el flujo de trabajo y mejorando la visibilidad de las tareas.
 
