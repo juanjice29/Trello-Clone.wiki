@@ -5,6 +5,6 @@ Esta aplicación es una alternativa a Trello, diseñada para facilitar la colabo
 Navegación de la Wiki:
 
 * [Arquitectura](https://github.com/juanjice29/Trello-Clone/wiki/Arqutectura)
-* [Historias de Usuario (HU)]
-* [Modelo de Seguridad]
-* [Pruebas]
+* [Historias de Usuario (HU)](https://github.com/juanjice29/Trello-Clone/wiki/Historias-de-usuario)
+* [Modelo de Seguridad](https://github.com/juanjice29/Trello-Clone/wiki/Modelo-de-seguridad)
+* [Pruebas](https://github.com/juanjice29/Trello-Clone/wiki/Pruebas)
